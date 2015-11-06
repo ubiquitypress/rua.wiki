@@ -18,6 +18,6 @@ The Overview allows you to see a quick glance at where each of your book project
 
 ![](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/status_2.png)
 
-Whenever you select a book project from the Editor Dashboard, you're taken to the Status page. It displays a timeline of the books progress, and a message feed from the author, where you can chat with them. You then have the option to view My Tasks, which show a feed of tasks related to this book only, and Submission Details which show metadata of the book. 
+Whenever you select a book project from the Editor Dashboard, you're taken to the Status page. It displays a timeline of the book's progress, and a message feed from the author, where you can chat with them. You then have the option to view My Tasks, which show a feed of tasks related to this book only, and Submission Details which show metadata of the book. 
 
 ![](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/details.png)
