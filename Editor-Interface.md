@@ -20,35 +20,33 @@ The Overview allows a quick glance at which stage each book project is in the sy
 
 Whenever a book project is selected from the Editor Dashboard, the Current Status page will appear. The left hand column provides a selection of pages that should provide an editor with access to all of the information associated with the submission. These pages develop as the submission progresses through the editorial process.
 
-### Current Status
+#### Current Status
 This displays a timeline of the book's progress in the middle column. A message feed is available in the right column from which editors and authors can post messages that allow instant chat.
 
-### My Tasks
+#### My Tasks
 
 This shows a feed of tasks related to this book only. Once tasks are completed then they are automatically removed from this list.
 
-### Submission Details
-
-![](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/details.png)
+#### Submission Details
 
 This page contains the main details provided during the submission process. This includes author details, a description of the book, the submission cover letter, the revision history and a declaration of competing interests. The right column provides access to the files associated with the submission. The full file history (versions) is available, as well as the option to update or delete the current files.
 
-### Review
+#### Review
 
 This page is available only once the peer-review stage has been activated. When available this page will display all the existing peer-review history and allow for further review to be conducted by clicking the '+Start New Round' button.
 
-#### Editing
+##### Editing
 
 This page is available only once the submission has been editorially accepted. This stage is optional, but allows for the accepted files to be copyedited or have an index created.
 
-### Production
+#### Production
 
 This page is available only once the submission has been accepted and is available to be typeset and move to publication. The page shows typesetting history and will hold the final publication files.
 
-### Catalog
+#### Catalog
 
 This page contains a wealth of information on the book, via the tabs Metadata, Identifiers, Contributors, Retailers, Cover Image, Peer Review. Press Editors will be mostly concerned with the first three tabs, as these relate to the metadata and details assocaited with the publication. The Production team will use the Retailers and Cover Image tabs during their tasks prior to publication. Each tab can be updated at any stage of the editorial process.
 
-### Logs
+#### Logs
 
 This page lists all of the tasks that have been completed for this book since the original submission. This list is displayed chronologically, with the most recent activity at the top of the list. A tab in the top left corner of the page also allows access to an email log that records all outgoing emails sent regarding the specific submission.
