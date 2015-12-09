@@ -1,6 +1,9 @@
 ## New Submissions
  
-Once a submission has been completed the editor dashboard will indicate the new content in the right hand 'Recent Activity' log and also have the submission listed in the left hand column that shows all submissions in process. Each book project is marked with it's current stage, there all new projects will be marked as 'New Submission', which is shown as a yellow tag. To access the submission the editor should click on the project within this left hand column.
+Once a submission has been completed the editor dashboard will indicate the new content in the right hand 'Recent Activity' log and also have the submission listed in the left hand column that shows all submissions in process. Each book project is marked with it's current stage, there all new projects will be marked as 'New Submission', which is shown as a yellow tag.
+
+To access the submission:
+- click on the project within the left hand column.
 
 Editor Dashboard
 ![Rua Dashboard](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/new-submission-dashboard.png)
