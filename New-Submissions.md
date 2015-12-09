@@ -5,6 +5,8 @@ Once a submission has been completed the editor dashboard will indicate the new 
 Editor Dashboard
 ![Rua Dashboard](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/new-submission-dashboard.png)
 
-![New submission](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/new-submission.png)
 When the submission has been accessed the default landing page will display the 'Current Status' details. A new submission will have no processing history, therefore this page will have little information on it.
+
+Current Status
+![New submission](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/new-submission.png)
 
