@@ -4,20 +4,31 @@ The interface design for Rua moves from left to right, with the navigation block
 
 ![Rua Dashboard](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/editor_dash.png)
 
-1. Filterable list of current and in progress submissions. You can click the link at the top to view the Proposal System and below that there is a link to the overview.
-2. The middle block is a list of outstanding Editorial tasks. You can mark them as read.
-3. The right hand block is a feed of the system log, it will display the latest actions across the platform.
+1. The left column displays a filterable list of all in progress submissions. Click the link at the top to view the Proposal System. There is also a button to the overview page at the top of the grey filter box.
+2. The middle block is a list of outstanding Editorial notifications. Notifications can be removed by marking them as read.
+3. The right hand block is a feed of the system log. This will list all of the recent activity/latest actions across the book platform.
 
 ## Overview
 
 ![Editor Overview](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/editor_overview.png)
 
-The Overview allows you to see a quick glance at where each of your book projects are in the system. It displays recently completed and outstanding actions. Clicking on a card will open up the project on the current stage.
+The Overview allows a quick glance at which stage each book project is in the system. It displays recently completed and outstanding actions. Clicking on a card will open up the project on the current stage.
 
-## Current Status
+## Submission details
 
 ![](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/status_2.png)
 
-Whenever you select a book project from the Editor Dashboard, you're taken to the Status page. It displays a timeline of the book's progress, and a message feed from the author, where you can chat with them. You then have the option to view My Tasks, which show a feed of tasks related to this book only, and Submission Details which show metadata of the book. 
+Whenever a book project is selected from the Editor Dashboard, the Current Status page will appear. The left hand column provides a selection of pages that should provide an editor with access to all of the information associated with the submission. These pages develop as the submission progresses through the editorial process.
+
+### Current Status
+This displays a timeline of the book's progress in the middle column. A message feed is available in the right column from which editors and authors can post messages that allow instant chat.
+
+### My Tasks
+
+This shows a feed of tasks related to this book only. Once tasks are completed then they are automatically removed from this list.
+
+### Submission Details
+
+This page contains the main details provided during the submission process. This includes author details, a description of the book, the submission cover letter, the revision history and a declaration of competing interests. The right column provides access to the files associated with the submission. The full file history (versions) is available, as well as the option to update or delete the current files.
 
 ![](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/details.png)
