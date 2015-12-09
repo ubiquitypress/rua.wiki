@@ -29,6 +29,26 @@ This shows a feed of tasks related to this book only. Once tasks are completed t
 
 ### Submission Details
 
+![](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/details.png)
+
 This page contains the main details provided during the submission process. This includes author details, a description of the book, the submission cover letter, the revision history and a declaration of competing interests. The right column provides access to the files associated with the submission. The full file history (versions) is available, as well as the option to update or delete the current files.
 
-![](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/details.png)
+### Review
+
+This page is available only once the peer-review stage has been activated. When available this page will display all the existing peer-review history and allow for further review to be conducted by clicking the '+Start New Round' button.
+
+### Editing
+
+This page is available only once the submission has been editorially accepted. This stage is optional, but allows for the accepted files to be copyedited or have an index created.
+
+### Production
+
+This page is available only once the submission has been accepted and is available to be typeset and move to publication. The page shows typesetting history and will hold the final publication files.
+
+### Catalog
+
+This page contains a wealth of information on the book, via the tabs Metadata, Identifiers, Contributors, Retailers, Cover Image, Peer Review. Press Editors will be mostly concerned with the first three tabs, as these relate to the metadata and details assocaited with the publication. The Production team will use the Retailers and Cover Image tabs during their tasks prior to publication. Each tab can be updated at any stage of the editorial process.
+
+### Logs
+
+This page lists all of the tasks that have been completed for this book since the original submission. This list is displayed chronologically, with the most recent activity at the top of the list. A tab in the top left corner of the page also allows access to an email log that records all outgoing emails sent regarding the specific submission.
