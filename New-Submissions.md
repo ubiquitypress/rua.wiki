@@ -23,6 +23,8 @@ The Editor can review these details and decide if the submission a) needs revisi
 - edit the template email at the bottom of the page, as you wish
 - click the 'Request Revisions' button at the bottom of the page
 
+When the revisions are received the editor will be notified. The assessment can be re-done and and editorial decision made to ask for more revisions, sent to review or reject the submission.
+
 #### Move submission to review
 - click the 'Move to Review' button located at the bottom of the editor menu
 - start review process (see 'Review' guidelines)
