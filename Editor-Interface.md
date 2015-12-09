@@ -37,7 +37,7 @@ This page contains the main details provided during the submission process. This
 
 This page is available only once the peer-review stage has been activated. When available this page will display all the existing peer-review history and allow for further review to be conducted by clicking the '+Start New Round' button.
 
-### Editing
+#### Editing
 
 This page is available only once the submission has been editorially accepted. This stage is optional, but allows for the accepted files to be copyedited or have an index created.
 
