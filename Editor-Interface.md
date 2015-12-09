@@ -35,7 +35,7 @@ This page contains the main details provided during the submission process. This
 
 This page is available only once the peer-review stage has been activated. When available this page will display all the existing peer-review history and allow for further review to be conducted by clicking the '+Start New Round' button.
 
-##### Editing
+#### Editing
 
 This page is available only once the submission has been editorially accepted. This stage is optional, but allows for the accepted files to be copyedited or have an index created.
 
@@ -45,7 +45,7 @@ This page is available only once the submission has been accepted and is availab
 
 #### Catalog
 
-This page contains a wealth of information on the book, via the tabs Metadata, Identifiers, Contributors, Retailers, Cover Image, Peer Review. Press Editors will be mostly concerned with the first three tabs, as these relate to the metadata and details assocaited with the publication. The Production team will use the Retailers and Cover Image tabs during their tasks prior to publication. Each tab can be updated at any stage of the editorial process.
+This page contains a wealth of information on the book, via the tabs Metadata, Identifiers, Contributors, Retailers, Cover Image, Peer Review. Press Editors will be mostly concerned with the first three tabs, as these relate to the metadata and details associated with the publication. The Production team will use the Retailers and Cover Image tabs during their tasks prior to publication. Each tab can be updated at any stage of the editorial process.
 
 #### Logs
 
