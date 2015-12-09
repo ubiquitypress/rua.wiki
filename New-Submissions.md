@@ -1,5 +1,3 @@
-### New Submissions
- 
 Once a submission has been completed the editor dashboard will indicate the new content in the right hand 'Recent Activity' log and also have the submission listed in the left hand column that shows all submissions in process. Each book project is marked with it's current stage, there all new projects will be marked as 'New Submission', which is shown as a yellow tag.
 
 To access the submission:
@@ -24,5 +22,13 @@ The Editor can review these details and decide if the submission a) needs revisi
 - add the deadline for in which the revisions should be returned in the 'Due Date' box
 - edit the template email at the bottom of the page, as you wish
 - click the 'Request Revisions' button at the bottom of the page
+
+#### Move submission to review
+- click the 'Move to Review' button located at the bottom of the editor menu
+- start review process (see 'Review' guidelines)
+
+#### Reject the submission
+- click the 'Reject Submission' button located at the bottom of the editor menu
+- click the 'Decline' button to confirm that the submission is rejected
 
 
