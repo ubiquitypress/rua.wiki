@@ -4,7 +4,7 @@ The interface design for Rua moves from left to right, with the navigation block
 
 ![Rua Dashboard](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/editor_dash.png)
 
-1. The left column displays a filterable list of all in progress submissions. Click the link at the top to view the Proposal System. There is also a button to the overview page at the top of the grey filter box.
+1. The left column displays a filterable list of all in progress submissions. Click the link at the top to view the Proposal System. There is also a button to the overview page at the top of the grey filter box. Each book has a stage: In Progress (incomplete submission), New Submission, Editing, Production.
 2. The middle block is a list of outstanding Editorial notifications. Notifications can be removed by marking them as read.
 3. The right hand block is a feed of the system log. This will list all of the recent activity/latest actions across the book platform.
 
