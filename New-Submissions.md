@@ -13,9 +13,16 @@ Editor Dashboard
 When the submission has been accessed the default landing page will display the 'Current Status' details. A new submission will have no processing history, therefore this page will have little information on it.
 
 The submission details and the book files are available by clicking on:
-- the 'Submission Details' tab (e.g. Author names; Book Description; Cover letter; Suggested reviewers)
+- the 'Submission Details' tab (e.g. Submitted files; Author names; Book Description; Cover letter; Suggested reviewers)
 - the 'Catalog' tab (e.g Title, Keywords, Licence; Abstract; Contributors)
 
-Current Status
-![New submission](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/new-submission.png)
+The Editor can review these details and decide if the submission a) needs revisions prior to sending to peer-review, b) is ready in its current form to move into peer-review, or c) is not appropriate and will be rejected. These can be done by:
+
+#### Revisions prior to review
+- click the 'Request Revisions' button located at the bottom of the editor menu
+- write details of the revisions that are required in the 'Notes from Editor' text box
+- add the deadline for in which the revisions should be returned in the 'Due Date' box
+- edit the template email at the bottom of the page, as you wish
+- click the 'Request Revisions' button at the bottom of the page
+
 
