@@ -18,7 +18,7 @@ Once the Review stage is activated the editor must:
 - select the appropriate review form from the drop down menu at the bottom of the page (there may only be one option). This is the pre-designed form that the reviewers will be asked to follow during their review.
 - when the editor is happy with all of the details on the reviewer invitation page then they must click the 'Submit' button, located at the bottom right of the page. This will send the email invitation to the reviewer(s)
 
-When the above is completed then the screen should return to the Review overview page, which now displays the files chosen for review, along with the reviewer details:
+When the above is completed then the screen should return to the Review overview page, which now displays the files chosen for review, along with the reviewer details. The process can be repeated if more reviewers are required:
 ![reviewer-invited](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/reviewers-invited.png)
 
 
