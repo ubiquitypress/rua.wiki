@@ -9,6 +9,7 @@ If the review invitation is accepted then the reviewer will now have access to a
 - download all relevant files using their 'Download' button
 - after reading the content the review can be completed either by:
     - completing the review form displayed in the right column
-    OR
+    
+OR
     - downloading the review form using the button at the top of the right column and completing the review details in this file.
 
