@@ -2,3 +2,13 @@ When invited to conduct a review, the reviewer will be asked to click a link wit
 
 ![reviewer dashboard](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/reviewer-dashboard.png)
 
+The reviewer can assess the submission details and must click either the 'I Accept' or 'I Decline' button, located at the bottom of the middle column. This will send the response back to the editor.
+
+If the review invitation is accepted then the reviewer will now have access to all of the files for review, available in the centre column and the review form in the right column. To complete the review the reviewer should:
+
+- download all relevant files using their 'Download' button
+- after reading the content the review can be completed either by:
+    - completing the review form displayed in the right column
+    OR
+    - downloading the review form using the button at the top of the right column and completing the review details in this file.
+
