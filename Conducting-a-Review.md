@@ -10,7 +10,7 @@ If the review invitation is accepted then the reviewer will now have access to a
 - after reading the content the review can be completed either by:
     - completing the review form displayed in the right column OR
     - downloading the review form using the 'download' button at the top of the right column and completing the review details in this file.
-        - When complete the file should be saved and then uploaded to section 2 of the right column using the 'Brose' button
+        - When complete the file should be saved and then uploaded to section 2 of the right column using the 'Browse' button
 - select a recommendation to the editor from the drop down menu
 - declare if they do or do not have any competing interests associated with the book submission
 - when happy with the review feedback the 'Submit your review' button must be clicked, located at the bottom of the right column
