@@ -19,11 +19,11 @@ The Editor can review these details and decide if the submission a) needs revisi
 #### Revisions prior to review
 - click the 'Request Revisions' button located at the bottom of the editor menu
 - write details of the revisions that are required in the 'Notes from Editor' text box
-- add the deadline for in which the revisions should be returned in the 'Due Date' box
-- edit the template email at the bottom of the page, as you wish
+- add the deadline that the revisions should be returned in the 'Due Date' box (the author will see this when they log into their submission)
+- edit the template email at the bottom of the page, as you wish (this will be sent to the author)
 - click the 'Request Revisions' button at the bottom of the page
 
-When the revisions are received the editor will be notified. The assessment can be re-done and and editorial decision made to ask for more revisions, sent to review or reject the submission.
+When the revisions are received the editor will be notified. The assessment can be re-done and and editorial decision made to ask for further revisions (repeating the steps above), send to review or reject the submission (see below).
 
 #### Move submission to review
 - click the 'Move to Review' button located at the bottom of the editor menu
