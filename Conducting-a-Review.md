@@ -17,7 +17,7 @@ If the review invitation is accepted then the reviewer will now have access to a
 
 ![reviewer screen](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/review-screen.png)
 
-Once the above is complete then the details are automatically sent to the editors and the reviewer screen will display a confirmation that the review has been completed, along with details of their feedback.
+Once the above is complete then the details are automatically sent to the editors and the reviewer screen will display a confirmation that the review has been completed, along with details of their feedback. No further tasks are required from the reviewer.
 
 ![review complete](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/completed-review.png)
 
