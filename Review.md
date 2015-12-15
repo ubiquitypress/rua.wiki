@@ -2,7 +2,7 @@ A submission is moved into the 'Review' stage once the 'Move to Review' button i
 
 ![editor left column](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/new-submission.png)
 
-Once the 'Move to Review' button is clicked then the first round of review has been activated and a new 'Review' page becomes available. To start the review process the editor must complete the below steps. The editor can choose whether  internal review (e.g an editorial board/committee) or external peer-review will be conducted. Both processes are the same and both can be completed.
+Once the 'Move to Review' button is clicked then the first round of review has been activated and a new 'Review' page becomes available. To start the review process the editor must complete the below steps. The editor can choose whether  internal review (e.g an editorial board/committee) or external peer-review will be conducted. Both processes follow the same workflow and both can be completed.
 
 Once the Review stage is activated the editor must:
 
