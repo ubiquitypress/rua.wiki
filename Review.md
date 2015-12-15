@@ -22,6 +22,6 @@ When the above is completed then the screen will return to the Review overview p
 
 ![reviewer-invited](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/reviewers-invited.png)
 
-
+**Processing a Review
 
 
