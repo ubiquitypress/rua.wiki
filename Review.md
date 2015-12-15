@@ -38,5 +38,29 @@ Once the editor has analysed the review feedback then they can a) ask the author
 
 To request edits to the submitted files the editor must:
 - click the 'Request Revisions' in the left hand column
-- add the full details of the edits that are required, based on the review feedback
+- add the full details of the edits that are being requested, based on the review feedback, into the 'Notes from the editor' text box. This text will be displayed to the author so must be detailed enough to provide all necessarily editorial requirements
+- select a due date from the middle box. This will be the deadline given to the authors for them to re-submit their revised files
+- edit the email as required. The template will already be displayed, however this will often need to be edited on a book by book basis
+- when the editor is happy with the detail/requests for revisions then they must click the 'Request Revisions' button at the base of the page. This will send the email and provide the revision notes to the author.
 
+![request revisions](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/request-revisions.png)
+
+When revisions have been requested then the editor can view the details (round, date requested and deadline for re-submision) on the 'Review' page of the submission.
+
+###Reject the submission
+
+If the editorial decision is reject the submission then the editor must:
+- click the 'Reject submission' button in the left column
+- click the button 'Decline' to confirm that you will be permanently rejecting the submission
+- an email will then be available to edit prior to sending. This should explain the editorial decision along with any other relevant information (e.g. review forms)
+
+###Start a new round of review
+
+If the editor is unable to reach an editorial decision based on the original review feedback then further rounds of review may be required. To do this, the editor must:
+- select the review page from the left hand column
+- click the '+Start New Round' button at the top of the centre column
+- a new round of review options will now be displayed, where the editor can select files and invite reviewers by following the same process as the first round of review (see above)
+
+###Accept the book for publication
+
+Once the editor is happy with the book content and no further revisions or review are required then the editor can editorially accept the 
