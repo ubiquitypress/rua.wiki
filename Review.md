@@ -22,6 +22,21 @@ When the above is completed then the screen will return to the Review overview p
 
 ![reviewer-invited](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/reviewers-invited.png)
 
-**Processing a Review
+##Processing a Review
 
+Once the reviewer(s) have completed their tasks and submitted the review feedback the editor see that the reviewer details now show their recommendation where it originally displayed 'Awaiting recommendation'. The editor can access the full review details by clicking on the 'View Review' button.
+
+![review submitted](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/review-submitted.png)
+
+When viewing the review details the right hand column will provide any attached files that the reviewer provided, their overall editorial recommendation, their competing interests declaration and the details of their review feedback.
+
+![review data](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/review-data.png)
+
+Once the editor has analysed the review feedback then they can a) ask the author(s) for revisions to the book files, b) reject the submission as unacceptable for publication, c) start a new round of review, or d) accept the book for publication.
+
+###Requesting revisions
+
+To request edits to the submitted files the editor must:
+- click the 'Request Revisions' in the left hand column
+- add the full details of the edits that are required, based on the review feedback
 
