@@ -63,4 +63,4 @@ If the editor is unable to reach an editorial decision based on the original rev
 
 ###Accept the book for publication
 
-Once the editor is happy with the book content and no further revisions or review are required then the editor can editorially accept the 
+Once the editor is happy with the book content and no further revisions or review are required then the editor can editorially accept the .....................
