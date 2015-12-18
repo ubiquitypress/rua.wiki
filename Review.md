@@ -1,3 +1,5 @@
+##Inviting a Reviewer
+
 A submission is moved into the 'Review' stage once the 'Move to Review' button is clicked. This can be found at the bottom of the left hand column when viewing the submission details.
 
 ![editor left column](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/new-submission.png)
@@ -63,4 +65,7 @@ If the editor is unable to reach an editorial decision based on the original rev
 
 ###Accept the book for publication
 
-Once the editor is happy with the book content and no further revisions or review are required then the editor can editorially accept the .....................
+Once the editor is happy with the book content and no further revisions or review are required then the editor can editorially accept the book submission by:
+- clicking the 'Move to Editing' button located in the left column
+- an email will then be sent to the author notifying them of the editorial decision and the next processes
+- the editor will automatically be taken to the start of the Editing stage for copyediting, indexing or typesetting (see Editing page for more details).
