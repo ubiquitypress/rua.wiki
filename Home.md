@@ -6,6 +6,7 @@ Welcome to the rua wiki! We're going to outline how to use Rua for Editors.
 * [[Review|Review]]
 * [[Conducting a Review|Conducting a Review]]
 * [[Editing|Editing]]
+* [[Instructions for Copyeditors|Instructions for Copyeditors]]
 * [[Production|Production]]
 * [[Catalog|Catalog]]
 * [[Manager|Manager]]
