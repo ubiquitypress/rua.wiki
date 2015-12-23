@@ -43,4 +43,4 @@ When the author completes their copyediting task the editor will be notified, in
 
 ![final copyedit page](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/final+copyedit.png)
 
-If the editor agrees that the files are now ready for typesetting then they mus click the 'Move to Production' button at the bottom of the left column. This will activate the Production page, where the typesetting process can be initiated (see 'Production' instructions).
+If the editor agrees that the files are now ready for typesetting then they mus click the 'Move to Production' button at the bottom of the left column. This will activate the Production page, where the typesetting process can be initiated (see 'Production' instructions). Should further copyediting be required then the above steps can be repeated until the files are ready for typesetting.
