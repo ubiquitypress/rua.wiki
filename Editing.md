@@ -34,3 +34,13 @@ The editor should now see that the copyeditor has completed their task and provi
 - click the 'Send Request' button at the bottom of the page, once the editor is happy with the information being provided. This will notify the author to review the copyedited files
 
 *note that this is the final stage that the author should make edits to their book content. Once the book has been typeset the editorial changes will not be permitted
+
+##Final sign off and sending to Production
+
+When the author completes their copyediting task the editor will be notified, including confirmation in the Notifications section of the Editor dashboard. The editor can now access the Editing page of the submission, where they can:
+* view the notes from the author in the 'Author Revision' section of the right column
+* download the file that has been signed off by the author, at the bottom of the right column
+
+![final copyedit page](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/final+copyedit.png)
+
+If the editor agrees that the files are now ready for typesetting then they mus click the 'Move to Production' button at the bottom of the left column. This will activate the Production page, where the typesetting process can be initiated (see 'Production' instructions).
