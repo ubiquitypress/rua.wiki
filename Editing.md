@@ -27,7 +27,7 @@ The editor can then access the submission via the left column, where they can re
 
 The editor should now see that the copyeditor has completed their task and provided notes back to the editor (optional), along with the copyedited files. These can be located at the bottom of the right column. The editor should:
 - download the copyedited files to check that the work has been completed and that they are suitable to send back to the author for final sign off
-    - if edits need to be made then the editor show make the changes and upload the new version of the file
+    - if edits need to be made then the editor should make the changes and upload the new version of the file
 - click the 'Invite Author to Review Copyedits' button
 - add notes to the author. They will see these notes when they log into their submission, therefore full instructions on what the author is being asked to do should be included*
 - edit the template email, as required
