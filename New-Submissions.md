@@ -19,6 +19,8 @@ If required, the editor can assign themselves or a colleague to be responsible f
 - selecting the appropriate editor from the list available in the right column (their name will then appear in the central column)
 - if they wish to inform the selected editor then the email icon next to the editors name should be clicked, which will produce an email box to write the message
 
+![assigned-editor](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/assigned-editor.png)
+
 After reviewing the submission details the editor can decide if the submission a) needs revisions prior to sending to peer-review, b) is ready in its current form to move into peer-review, or c) is not appropriate and will be rejected. These can be done by:
 
 #### Revisions prior to review
