@@ -70,3 +70,5 @@ When they are happy with the review feedback and can make an editorial decision 
 *Accept Proposal - informs the author that their proposal have been accepted for full submission and provides a link that they should use to submit the full book data (as some information will pull from the proposal stage it is important that they use this link rather than start a fresh submission)
 *Request Revisions - informs the author that their proposal needs to be edited before an editorial decision can be made. The author will be able to edit the existing proposal and then resubmit it. The editor will then be able to make a decision or send the revised proposal back out for review
 *Decline Proposal - informs the author that their proposal has been rejected and that the press do not wish to proceed with a full submission of the book
+
+![editorial-decision](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/editorial-decision.png)
