@@ -11,9 +11,8 @@ The proposal will have been submitted and electronically sent to the press edito
 
 Once a proposal has been submitted then the editor should be notified. They will then be able to access the proposal information by:
 
-* going to the Editor Dashboard
-* clicking on the 'Proposals Dashboard' button, located in the top left of the screen
-* clicking the 'View' button for the appropriate proposal that is listed.
+* clicking on the 'Proposals Dashboard' button, located in the top menu
+* clicking the 'View' button for the appropriate proposal that is listed
 
 From here they will be able to view all of the information that has been provided, as part of the submitted proposal. The proposal editor has the options to:
 1. accept the proposal (proposal will be accepted and the author can make a full submission)
@@ -23,7 +22,11 @@ From here they will be able to view all of the information that has been provide
 
 These actions can all be completed via the buttons available at the bottom of the proposal screen.
 
-![proposal options](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal+options.png)
+![proposal options](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal-options.png)
+
+The editor can also download the proposal details into a Word file or edit the submitted details (e.g. correct a typo) via the two buttons in the proposal banner
+
+![download or edit](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/download-or-edit.png)
 
 ##Inviting reviewers
 
