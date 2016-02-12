@@ -42,3 +42,31 @@ If the editor wishes to have review feedback from other people or an editorial c
 When complete, the reviewer details will be available at the bottom of the proposal page, along with details of whether the review invitation has been accepted, it's due date and if it has been completed.
 
 ![proposal reviewer invited](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal+reviewers+invited.png)
+
+##Completing a review
+
+When the reviewer receives their email invitation it will include a link to the online portal that they must click. They will be presented with their invited task and the button 'View Task' that they should click to view the review details.
+
+![reviewer-to-do](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/reviewer-task.png)
+
+They will then be able to reply to the editor whether they wish to accept or decline the invitation by clicking the appropriate button.
+
+If the invitation is accepted then the reviewer should provide their feedback on the proposal details (provided in the left column). This can be done by entering the relevant comments into the feedback form in the right column of the page.
+
+![proposal-review](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal-review.png)
+
+When the right column is complete then the reviewer must click the 'Submit your review' button and their task will show as complete. The editor will be notified of this action so that the editorial process can continue.
+
+##Editorial decision
+
+When the review has been complete, the editor should log back into the proposal, via the dashboard. At the bottom of the proposal page they will now see that the review tasks has been completed along with the date that it was completed on. The editor can assess the review feedback by clicking the 'View Review' text in the row associated with the reviewer.
+
+![view-review](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/view-review.png)
+
+The editor can view all of the reviewers comments in the right column of the page, along with the overall editorial recommendation and if any competing interests were declared.
+
+When they are happy with the review feedback and can make an editorial decision then the appropriate button should be selected from the bottom of the page. The options are:
+
+*Accept Proposal - informs the author that their proposal have been accepted for full submission and provides a link that they should use to submit the full book data (as some information will pull from the proposal stage it is important that they use this link rather than start a fresh submission)
+*Request Revisions - informs the author that their proposal needs to be edited before an editorial decision can be made. The author will be able to edit the existing proposal and then resubmit it. The editor will then be able to make a decision or send the revised proposal back out for review
+*Decline Proposal - informs the author that their proposal has been rejected and that the press do not wish to proceed with a full submission of the book
