@@ -1,4 +1,4 @@
-Once a submission has been completed the editor dashboard will indicate the new content in the right hand 'Recent Activity' log and also have the submission listed in the left hand column that shows all submissions in process. Each book project is marked with it's current stage. All new projects will be marked as 'New Submission', which is shown as a yellow tag.
+Once an author successfully completes a submission the editor dashboard will indicate the new content in the right hand 'Recent Activity' log and also have the submission listed in the left hand column that shows all submissions in process. Each book project is marked with it's current stage. All new projects will be marked as 'New Submission', which is shown as a yellow tag.
 
 To access the submission:
 - click on the project within the left hand column.
@@ -14,7 +14,12 @@ The submission details and the book files are available by clicking on:
 - the 'Submission Details' tab (e.g. Submitted files; Author names; Book Description; Cover letter; Suggested reviewers)
 - the 'Catalog' tab (e.g Title, Keywords, Licence; Abstract; Contributors)
 
-The Editor can review these details and decide if the submission a) needs revisions prior to sending to peer-review, b) is ready in its current form to move into peer-review, or c) is not appropriate and will be rejected. These can be done by:
+If required, the editor can assign themselves or a colleague to be responsible for the processing of this submission. They can do this by:
+- clicking the 'Add editors' button at the top of the Submission Details page
+- selecting the appropriate editor from the list available in the right column (their name will then appear in the central column)
+- if they wish to inform the selected editor then the email icon next to the editors name should be clicked, which will produce an email box to write the message
+
+After reviewing the submission details the editor can decide if the submission a) needs revisions prior to sending to peer-review, b) is ready in its current form to move into peer-review, or c) is not appropriate and will be rejected. These can be done by:
 
 #### Revisions prior to review
 - click the 'Request Revisions' button located at the bottom of the editor menu
