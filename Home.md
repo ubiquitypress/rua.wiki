@@ -12,3 +12,4 @@ Welcome to the rua wiki! We're going to outline how to use Rua for Editors.
 * [[Catalog|Catalog]]
 * [[Manager|Manager]]
 * [[Admin|Admin]]
+* [[Settings]]
