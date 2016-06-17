@@ -4,6 +4,7 @@ For a potential author to submit a book proposal to the press, they must:
 * log into RUA with their user details
 * go to their 'Author Dashboard'. If they do not automatically land on this page then this is accessible via the top menu
 * click the 'Submit' button that is available in the top of the left column and choose 'Proposal' from the drop down menu
+
 ![submit a proposal button](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/submit+proposal.png)
 * complete the online form that is presented and click the 'Finish' button at the bottom
 
