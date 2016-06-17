@@ -74,6 +74,7 @@ If the editor wishes to have review feedback from other people or an editorial c
 
 When complete, the reviewer details will be available at the bottom of the proposal page, along with details of whether the review invitation has been accepted, it's due date and if it has been completed. It is also possible to withdraw or delete an existing review assignment.
 
+![proposal reviewers invited](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal+reviewers+invited.png)
 
 ##Completing a review
 
