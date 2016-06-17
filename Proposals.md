@@ -1,11 +1,32 @@
 ##Submitting a proposal
 
-For a potential author to submit a book proposal to the press, they should:
+For a potential author to submit a book proposal to the press, they must:
+* log into RUA with their user details
 * go to their 'Author Dashboard'. If they do not automatically land on this page then this is accessible via the top menu
 * click the 'Submit a Proposal' button that is available in the top of the left column
 * complete the online form and click the 'Finish' button at the bottom
 
-The proposal will have been submitted and electronically sent to the press editor for their assessment. The author should receive a confirmation email that the details have been received.
+When the 'Finish' button is clicked,the proposal will be submitted and electronically sent to the press editor for their assessment. The author should receive a confirmation email that the details have been received.
+
+###Saving an incomplete proposal
+
+If an author wishes to complete a proposal in stages then the bottom of the proposal form also displays a 'Save' button. If this is clicked then the existing contents of the form will be saved. The author can re-access the form by:
+* logging into RUA
+* viewing their 'Author Dashboard'
+* clicking on the 'Continue Proposal' that will appear in the left column
+* continue editing the proposal form and complete steps as above
+
+![saved proposal](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/saved+proposal.png)
+
+###Submitting a proposal on behalf of an author
+
+If an author has emailed their proposal to the publisher and they cannot complete the online form then it is possible for the publisher to upload the details on their behalf. To do this, the Press Editor must:
+
+* create a user account for the new author. This can be done via the drop down menu in the top right of the screen (Manager > Users > +Add New User). The editor should complete as much of the user information as possible and ensure that the 'Author' role has been selected. To generate an initial password for the author, the tick box at the bottom of the form should be ticked. The editor should make a note of the username and password and pass these details to the author.
+* from the drop down menu in the top right corner of the screen, select 'Switch Account'.
+* search for the author's new account and click on the name. This will log the editor into RUA as this account holder by proxy
+* the editor can then complete the proposal by following the above steps, on the author's behalf. This is likely to involve copying and pasting information that the author has provided via email into the proposal form.
+* when complete, the editor must log out of the proxy account and log back in with their own account details. The new proposal should be available for the publisher to then assess online and process accordingly.
 
 ##Reviewing a proposal
 
