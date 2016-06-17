@@ -75,34 +75,48 @@ If the editor wishes to have review feedback from other people or an editorial c
 
 When complete, the reviewer details will be available at the bottom of the proposal page, along with details of whether the review invitation has been accepted, it's due date and if it has been completed. It is also possible to withdraw or delete an existing review assignment.
 
-![proposal reviewers invited](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal+reviewers+invited.png)
+![proposal reviewers invited](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal+reviewers+display.png)
 
 ##Completing a review
 
-When the reviewer receives their email invitation it will include a link to the online portal that they must click. They will be presented with their invited task and the button 'View Task' that they should click to view the review details.
+When the reviewer receives their email invitation it will include a link to the online portal that they must click. This link will remain the same for their whole review task and can therefore be used to access the review at a later date.
 
-![reviewer-to-do](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/reviewer-task.png)
+The reviewer will be presented with on-screen instructions on what they are being asked to complete. The proposal to review is available at the bottom of this screen. The reviewer must reply to the editor to confirm whether they wish to accept or decline the invitation by clicking the appropriate button. The editor will be automatically notified of this decision.
 
-They will then be able to reply to the editor whether they wish to accept or decline the invitation by clicking the appropriate button.
+![proposal reviewer instructions](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal+reviewer+instructions.png)
 
-If the invitation is accepted then the reviewer should provide their feedback on the proposal details (provided in the left column). This can be done by entering the relevant comments into the feedback form in the right column of the page.
+If the invitation is accepted then the reviewer must provide their feedback on the proposal details. This can be done by entering the relevant comments into the feedback form in the right column of the page, or uploading a file with their comments via the 'Upload Review File' option within the feedback form.
+
+Should the reviewer wish to review the proposal away from the RUA system then they can click the 'Download proposal' button in the banner, which will provide a Word version of the proposal for them to save locally on their computer.
 
 ![proposal-review](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal-review.png)
 
-When the right column is complete then the reviewer must click the 'Submit your review' button and their task will show as complete. The editor will be notified of this action so that the editorial process can continue.
+To complete the review, the reviewer must:
+* complete the review form in the right column / upload their comments
+* provide a recommendation to the editor
+* declare if they have any competing interests relating to the proposal (there is a link to provide more information on this subject)
+* click the 'Submit your review' button
+
+The task will now show as complete. The editor will be notified of this action so that the editorial process can continue.
 
 ##Editorial decision
 
-When the review has been complete, the editor should log back into the proposal, via the dashboard. At the bottom of the proposal page they will now see that the review tasks has been completed along with the date that it was completed on. The editor can assess the review feedback by clicking the 'View Review' text in the row associated with the reviewer.
+When the review has been complete, the editor must log back into the proposal, via the dashboard. At the bottom of the proposal page they will now see that the review task has been completed along with the date that it was completed on. The editor can assess the review feedback by clicking the 'View Review' text in the row associated with the reviewer.
 
 ![view-review](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/view-review.png)
 
-The editor can view all of the reviewers comments in the right column of the page, along with the overall editorial recommendation and if any competing interests were declared.
+The editor can view all of the reviewers comments, along with the overall editorial recommendation and if any competing interests were declared. If required, the editor can download a copy of the reviewer feedback via the button in the top banner.
 
-When they are happy with the review feedback and can make an editorial decision then the appropriate button should be selected from the bottom of the page. The options are:
+Should the editor require that the reviewer provide more information they can click the 'Reopen' link within the reviewer table. They can then add instructions/comments to the reviewer and draft and email to send them. When complete, the editor must click the 'Send and record decision' button.
+
+![reopen review](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/reopen+review.png)
+
+The reviewer should then answer the specific points being requested in the same manner as their original review.
+
+When an editor is happy with the review feedback and can make a final editorial decision then the appropriate button should be selected from the bottom of the page. The options are:
 
 *Accept Proposal - informs the author that their proposal have been accepted for full submission and provides a link that they should use to submit the full book data (as some information will pull from the proposal stage it is important that they use this link rather than start a fresh submission)
-*Request Revisions - informs the author that their proposal needs to be edited before an editorial decision can be made. The author will be able to edit the existing proposal and then resubmit it. The editor will then be able to make a decision or send the revised proposal back out for review
+*Request Revisions - informs the author that their proposal needs to be edited before an editorial decision can be made. The author will be able to edit the existing proposal and then resubmit it. The editor will then be able to make a decision or send the revised proposal back out for review, using the steps above
 *Decline Proposal - informs the author that their proposal has been rejected and that the press do not wish to proceed with a full submission of the book
 
 ![editorial-decision](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/editorial-decision.png)
