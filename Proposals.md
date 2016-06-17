@@ -3,10 +3,11 @@
 For a potential author to submit a book proposal to the press, they must:
 * log into RUA with their user details
 * go to their 'Author Dashboard'. If they do not automatically land on this page then this is accessible via the top menu
-* click the 'Submit a Proposal' button that is available in the top of the left column
-* complete the online form and click the 'Finish' button at the bottom
+* click the 'Submit' button that is available in the top of the left column and choose 'Proposal' from the drop down menu
+![submit a proposal button](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/submit+proposal.png)
+* complete the online form that is presented and click the 'Finish' button at the bottom
 
-When the 'Finish' button is clicked,the proposal will be submitted and electronically sent to the press editor for their assessment. The author should receive a confirmation email that the details have been received.
+When the 'Finish' button is clicked, the proposal will be submitted and electronically sent to the press editor for their assessment. The author will receive a confirmation email that the details have been received and a link to their online proposal.
 
 ###Saving an incomplete proposal
 
@@ -20,7 +21,7 @@ If an author wishes to complete a proposal in stages then the bottom of the prop
 
 ###Submitting a proposal on behalf of an author
 
-If an author has emailed their proposal to the publisher and they cannot complete the online form then it is possible for the publisher to upload the details on their behalf. To do this, the Press Editor must:
+If an author has emailed their proposal to the publisher and cannot complete the online form then it is possible for the publisher to upload the details on their behalf. To do this, the Press Editor must:
 
 * create a user account for the new author. This can be done via the drop down menu in the top right of the screen (Manager > Users > +Add New User). The editor should complete as much of the user information as possible and ensure that the 'Author' role has been selected. To generate an initial password for the author, the tick box at the bottom of the form should be ticked. The editor should make a note of the username and password and pass these details to the author.
 * from the drop down menu in the top right corner of the screen, select 'Switch Account'.
@@ -28,34 +29,45 @@ If an author has emailed their proposal to the publisher and they cannot complet
 * the editor can then complete the proposal by following the above steps, on the author's behalf. This is likely to involve copying and pasting information that the author has provided via email into the proposal form.
 * when complete, the editor must log out of the proxy account and log back in with their own account details. The new proposal should be available for the publisher to then assess online and process accordingly.
 
-##Reviewing a proposal
+Note: the author will receive an email acknowledging the submission of the proposal. It is therefore best practise for the editor to have forewarned the author that the submission will be made on their behalf and that they should expect this email.
+
+##Receiving a proposal
 
 Once a proposal has been submitted then the editor should be notified. They will then be able to access the proposal information by:
 
 * clicking on the 'Proposals Dashboard' button, located in the top menu
 * clicking the 'View' button for the appropriate proposal that is listed
 
-From here they will be able to view all of the information that has been provided, as part of the submitted proposal. The proposal editor has the options to:
-1. accept the proposal (proposal will be accepted and the author can make a full submission)
-2. request revisions to the proposal (author will need to make revisions to the proposal details before an editorial decision to accept or reject the proposal will be made)
-3. reject the proposal (the proposal will be rejected and no future revisions are possible)
-4. start review of the proposal details (invite reviewers to view the proposal details and provide peer-review feedback and advice to the editor)
+From here they will be able to view all of the information that has been provided as part of the submitted proposal.
 
-These actions can all be completed via the buttons available at the bottom of the proposal screen.
+The editor will also be able to see the following buttons within the proposal banner:
+![proposal banner](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal-banner.png)
+* Download proposal: allows the editor to download the completed proposal form as a Word file, so that they can assess the details offline
+* Book editors: allows a specific Book Editor to be assigned to the proposal. This helps to coordinate who is responsible for the processing of each proposal
+* Log: links to a page that details all events and emails sent as part of the proposal process
+* Contract: provides a location to store an electronic version of a contract, along with associated notes
+* Edit: allows the content of of the proposal to be edited and saved
+
+After the Press Editor (or other assigned Book Editor) has completed an initial assessment of the submitted proposal, they have the the options to:
+* accept the proposal as it is (proposal will be formally accepted, allowing the author to submit the full manuscript)
+* request revisions to the proposal (author will need to make revisions to the proposal before an editorial decision to accept or reject the proposal will be made)
+* reject the proposal (the proposal will be rejected and no future revisions are possible)
+* start review of the proposal (invite reviewers to view the proposal details and provide peer-review feedback and advice to the editor)
+
+These editorial actions can all be completed via the buttons available at the bottom of the proposal screen.
 
 ![proposal options](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal-options.png)
 
-The editor can also download the proposal details into a Word file or edit the submitted details (e.g. correct a typo) via the two buttons in the proposal banner
 
-![download or edit](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/download-or-edit.png)
+##Proposal peer-review
 
-##Inviting reviewers
-
-If the editor wishes to have review feedback from other people or an editorial committee then they can start this process by clicking the 'Start Review Process' button. This will take them to a page that lists all registered reviewers and all registered committees (related users that are grouped under a single title, so that they do not have to be selected individually). To invite someone to complete a review of the proposal details, the editor should:
+If the editor wishes to have review feedback from other people or an editorial committee then they can start this process by clicking the 'Start Review Process' button at the bottom of the page. This will take them to a display that lists all registered reviewers and all registered committees (related users that are grouped under a single title, so that they do not have to be selected individually). To invite someone to complete a review of the proposal details, the editor must:
 
 * select the individual reviewer(s) or committee(s) from the available lists
 * set a due date for which the editor would like all feedback returned by
 * select the appropriate review form that should be used to provide feedback
+* select the tick box 'Blind review' if they wish the submitting author's identity to be hidden from the reviewer
+* edit the template email, as needed / attach appropriate files to the email
 * click the 'Submit' button to activate the review invitations
 
 ![proposal review](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal+review.png)
