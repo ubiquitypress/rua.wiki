@@ -48,7 +48,7 @@ The editor will also be able to see the following buttons within the proposal ba
 * Contract: provides a location to store an electronic version of a contract, along with associated notes
 * Edit: allows the content of of the proposal to be edited and saved
 
-After the Press Editor (or other assigned Book Editor) has completed an initial assessment of the submitted proposal, they have the the options to:
+After the Press Editor (or other assigned Book Editor) has completed an initial assessment of the submitted proposal, they have the options to:
 * accept the proposal as it is (proposal will be formally accepted, allowing the author to submit the full manuscript)
 * request revisions to the proposal (author will need to make revisions to the proposal before an editorial decision to accept or reject the proposal will be made)
 * reject the proposal (the proposal will be rejected and no future revisions are possible)
@@ -72,9 +72,8 @@ If the editor wishes to have review feedback from other people or an editorial c
 
 ![proposal review](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal+review.png)
 
-When complete, the reviewer details will be available at the bottom of the proposal page, along with details of whether the review invitation has been accepted, it's due date and if it has been completed.
+When complete, the reviewer details will be available at the bottom of the proposal page, along with details of whether the review invitation has been accepted, it's due date and if it has been completed. It is also possible to withdraw or delete an existing review assignment.
 
-![proposal reviewer invited](https://s3-eu-west-1.amazonaws.com/ubiquity-partner-network/up/technical/wiki/proposal+reviewers+invited.png)
 
 ##Completing a review
 
